@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T20:07:01+00:00",
+  "generated_at": "2026-12-11T21:21:10+00:00",
   "coverage_status": "DISCOVERY_QUEUE_EMPTY",
   "warning": "Una cola vacía no acredita por sí sola cobertura histórica completa: depende de la exhaustividad de los canales públicos de descubrimiento disponibles.",
   "audit_registry": {
